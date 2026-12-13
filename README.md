@@ -21,9 +21,9 @@ The screens for all versions are designed for Tera Term with terminal settings o
 The panels use different heading colors to distinguish the active panel from the inactive one. The file lists use a blue background with bold white text, and the selected file name is shown in inverse video. The interface uses ANSI/VT escape sequences for colors and highlighting.
 
 <p align="center">
-<img src="Z80-MBC2_TWINZ80/Images/TWINZ80_MAIN_CPM2.jpg" width="300" />
-<img src="Z80-MBC2_TWINZ80/Images/TWINZ80_MAIN_CPM3.jpg" width="300" />
-<img src="Z80-MBC2_TWINZ80/Images/TWINZ80_MAIN_QPM.jpg" width="300" />
+<img src="/Images/TWINZ80_CPM2.jpg" width="300" />
+<img src="/Images/TWINZ80_CPM3.jpg" width="300" />
+<img src="/Images/TWINZ80_QPM.jpg" width="300" />
 </p>
 
 ## Keyboard commands
