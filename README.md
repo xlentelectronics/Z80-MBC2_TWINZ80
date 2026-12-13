@@ -94,7 +94,7 @@ First start the Z80-MBC2 in CP/M 2.2 mode. Go to drive `B` and start Turbo Pasca
 - Go to the `Compiler options`,  -> `O`
 - Select the `Compile option Com file`, -> `C`
 - Write down the hex number at `End address: ` (_e.g. D742_)
-- Switch of the Z80-MBC, remove SD card.
+- Switch off the Z80-MBC2, remove SD card.
 - Place SD card in your PC and copy via `CpmtoolsGui` on disk DS2N01.DSK the `TWINZ80.PAS`, `TWINUI.INC` and `TWINOPS.INC` files. Exit `CmptoolsGUI`. 
 - Place SD card back into the Z80-MBC2 and powerup to enter the `User menu`
 - Select CP/M 3.0 as OS 
