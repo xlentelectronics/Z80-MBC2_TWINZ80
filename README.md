@@ -1,4 +1,4 @@
-## TWINZ80 - Z80-MBC2 File Managers
+## TWINZ80 - Z80-MBC2 File Manager
 
 `TWINZ80.COM` is a two-panel file managers for the Z80-MBC2 running CP/M 2.2, QP/M 2.71 or CP/M 3.0. The layout and keyboard-driven workflow are inspired by the classic Norton Commander file manager.
 
