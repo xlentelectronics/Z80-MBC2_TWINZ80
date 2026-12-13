@@ -45,7 +45,7 @@ Their behavior therefore depends on the terminal sending the expected cursor-key
 
 ## Usage
 
-At startup, you can use the `/S` (or `/s`) switch (`TWINZ80.COM /S``) to enter the terminal columns and rows. By default, the setting is 90 x 40.
+At startup, you can use the `/S` (or `/s`) switch (`TWINZ80.COM /S`) to enter the terminal columns and rows. By default, the setting is 90 x 40.
 
 <p align="center">
 <img src="/Images/TWINZ80_START_CPM2.jpg" width="300" />
