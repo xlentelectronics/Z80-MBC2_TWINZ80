@@ -108,12 +108,9 @@ First start the Z80-MBC2 in CP/M 2.2 mode. Go to drive `B` and start Turbo Pasca
 - To compile, enter -> `C`  
 
 When compiling is finished, you see something like this;
-Compiling  --> B:TWINZ80.COM
-  1325 lines
-
-Code: 18677 bytes (20E3-69D8)
-Free: 17784 bytes (69D9-AF51)
-Data: 10224 bytes (AF52-D742)
+<p align="left">
+<img src="/Images/TWINZ80_COMPILE.jpg" width="335" />
+</p>
 
 `TWINZ80.COM` can now be used on the Z80-MBC2 by typing at the prompt TWINZ80.
 
