@@ -116,7 +116,7 @@ When compiling is finished, you see something like this;
 
 ## History
 
-The original idea for a Norton Commander look-alike file manager for CP/M came from Ralf Kammel, who developed TWIN for Z80-based CP/M systems (https://github.com). While TWIN works well with CP/M 3 on the Z80-MBC2, it did not work with CP/M 2.2 and QP/M 2.71 and some other improvements could be done as well. The final result is available on GitHub, and the behavior TWIN file managers is identical under the different OS and self-explanatory.
+The original idea for a Norton Commander look-alike file manager for CP/M came from Ralf Kammel, who developed TWIN for Z80-based CP/M systems (https://github.com). While TWIN works well with CP/M 3 on the Z80-MBC2, it did not work with CP/M 2.2 and QP/M 2.71 and some other improvements could be done as well. The final result is available on GitHub. The behavior of TWINZ80 file manager is identical under the different OS and self-explanatory.
 
 ## License
 
