@@ -48,7 +48,9 @@ Their behavior therefore depends on the terminal sending the expected cursor-key
 At startup, you can use the `/S` (or `/s`) switch (`TWINZ80.COM /S``) to enter the terminal columns and rows. By default, the setting is 90 x 40.
 
 <p align="center">
-<img src="Z80-MBC2_TWINZ80/Images/TWINZ80_START.jpg" width="300" />
+<img src="/Images/TWINZ80_START_CPM2.jpg" width="300" />
+<img src="/Images/TWINZ80_START_CPM3.jpg" width="300" />  
+<img src="/Images/TWINZ80_START_QPM.jpg" width="300" />
 </p>
 
 ## File lists
@@ -63,16 +65,12 @@ Press `S` to display the selected file as text. `.COM`, `.CMD`, or tokenized fil
 
 The viewer is intended for text files. Non-printing control characters may appear as dots or spaces.
 
-<p align="center">
-<img src="Z80-MBC2_TWINZ80/Images/TWINZ80_SHOW.jpg" width="450" />
-</p>
-
 ## Help
 
 When you type `H`, the Help screen will open. On the Help screen, the various switches and commands are explained.
 
 <p align="center">
-<img src="Z80-MBC2_TWINZ80/Images/TWINZ80_HELP.jpg" width="335" />
+<img src="/Images/TWINZ80_HELP_CPM3.jpg" width="335" />
 </p>
 
 ## Requirements
