@@ -139,7 +139,7 @@ These projects are licensed under the [MIT License](LICENSE) - see the `LICENSE`
 - Added H Help procedure. Help screen in new window
 - Change Commandline look and feel
 
-** Version 2.1** (December 2026) :
+**Version 2.1** (December 2026) :
 -  Solved the not Enough memory message at startup with CP/M 2.2 and QP/M 2.71 
 - Adapted BDOS calls from CP/M-86 (8086) to CP/M-80 (Z80)
 - Full CP/M 3.0 free disk space display enabled
