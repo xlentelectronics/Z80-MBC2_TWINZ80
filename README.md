@@ -4,7 +4,7 @@
 
 ## Remarks
 
-The `TWINZ80` application is written in Borland Turbo Pascal 3.01A with the Z80-MBC2 running in CP/M 2.2, QP/M 2.71 or CP/M 3.0. During startup the application detects which OS is running and shows in the startup screen and richt panel the OS type.  The application feature a two-panel interface to browse drives and perform common file operations without leaving the program.
+The `TWINZ80` application is written in Borland Turbo Pascal 3.01A with the Z80-MBC2 running in CP/M 2.2, QP/M 2.71 or CP/M 3.0. During startup the application detects which OS is running and shows in the startup screen and right panel the OS type.  The application feature a two-panel interface to browse drives and perform common file operations without leaving the program.
 
 ## Main screen
 
