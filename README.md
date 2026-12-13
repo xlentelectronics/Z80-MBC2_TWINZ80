@@ -57,7 +57,7 @@ At startup, you can use the `/S` (or `/s`) switch (`TWINZ80.COM /S`) to enter th
 
 Each panel displays up to 240 file names. The file names use the standard 8.3 format: up to eight characters for the name and three for the extension, separated by a period.
 
-`TWINZ80` use a flat CP/M directory structure; they do not provide subdirectory navigation. 
+`TWINZ80` use a flat CP/M / QP/M directory structure, they do not provide subdirectory navigation. 
 
 ## Text viewer
 
