@@ -78,8 +78,6 @@ When you type `H`, the Help screen will open. On the Help screen, the various sw
 ### Generic
 - Z80-MBC2
 - Tera Term or an 80 × 24 ANSI/VT-compatible terminal
-
-### TWINZ80.COM
 - CP/M 2.2, QP/M 2.71 or CP/M 3.0
 - Borland Turbo Pascal 3.01A for Z80 CP/M 3.0
 
